@@ -8,12 +8,11 @@ Platform Engineering · DevOps · Cloud · SRE · DevSecOps · AI Infrastructure
 
 ## Explore o ecossistema
 
-- [jobs](https://github.com/TheOpsNation/jobs) — Central de carreira: vacancies, me-contrata e market-radar.
+- [jobs](https://github.com/TheOpsNation/jobs) — Vagas e Market Radar.
 - [roadmaps](https://github.com/TheOpsNation/roadmaps) — Trilhas profissionais e materiais de estudo.
 - [labs](https://github.com/TheOpsNation/labs) — Laboratórios e desafios práticos.
-- [ai-hub](https://github.com/TheOpsNation/ai-hub) — Agentes, skills, prompts e MCPs.
-- [interviews](https://github.com/TheOpsNation/interviews) — Preparação para entrevistas.
-- [showcase](https://github.com/TheOpsNation/showcase) — Projetos e portfólios da comunidade.
+
+Mais adiante: [AI Hub](https://github.com/TheOpsNation/ai-hub), [Interviews](https://github.com/TheOpsNation/interviews) e [Showcase](https://github.com/TheOpsNation/showcase) estão congelados por enquanto.
 
 ## Contribua
 

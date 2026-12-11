@@ -11,24 +11,22 @@ Conectar profissionais de Platform Engineering, DevOps, Cloud, SRE, DevSecOps e 
 - Segurança, acessibilidade, atribuição e respeito aos contribuidores.
 - Português inicialmente, com caminho para internacionalização.
 
-## Escopo público
-Seis módulos: Jobs, Roadmaps (incluindo materiais de estudo), Labs, AI Hub, Interviews e Showcase.
-Jobs concentra vacancies (vagas) e me-contrata (perfis voluntários), que contém market-radar (inteligência de mercado baseada em vagas e, quando autorizado e apropriado, dados agregados).
-Os demais repositórios ficam despriorizados até migração e possível arquivamento. Não excluir histórico. Discussões poderão ser centralizadas no GitHub Discussions. Governança e infraestrutura são suporte técnico.
+## Entrega ativa
+**Market Radar #001:** infraestrutura no Brasil, com recorte de Platform Engineering. Inclui metodologia aberta, um roadmap guiado pelas evidências, um laboratório e um canal de feedback.
 
-## Fases
-| Fase | Entrega | Critério de conclusão |
-| --- | --- | --- |
-| P0 Fundação | Governança e simplificação | Padrões revisados, licenças aprovadas, mantenedores definidos |
-| P1 Jobs / Vacancies | Formulário, moderação, catálogo | Vagas legítimas aprovadas e pesquisáveis |
-| P1 Jobs / Me Contrata | Diretório voluntário | Perfis públicos consentidos, moderação e retirada |
-| P1 Roadmaps | Trilhas e curadoria | Trilhas iniciais com fontes e objetivos |
-| P2 Platform | SaaS integrado | Catálogo sincronizado, autenticação, favoritos e progresso |
-| P2 Labs, AI, Interviews e Showcase | Conteúdo prático | Exemplos reproduzíveis e revisão técnica |
-| P2 Jobs / Me Contrata / Market Radar | Relatórios | Amostra, metodologia e limitações publicadas |
+## Módulos
+| Módulo | Situação |
+| --- | --- |
+| Jobs (vagas e Market Radar) | Ativo |
+| Roadmaps (inclui materiais de estudo) | Ativo, a partir do Radar |
+| Labs | Ativo, um laboratório ligado ao Radar |
+| AI Hub, Interviews, Showcase | Congelados |
+| Me Contrata (perfis) | Congelado |
+
+`community`, `learning`, `toolbox` e `automation` estão arquivados; nada é excluído.
+
+## Depois
+Plataforma web que apresenta o conteúdo público do GitHub. Autenticação, banco de dados, pagamentos e IA ficam fora desta fase.
 
 ## Como acompanhar
-Consulte as issues de cada repositório. Prioridades, não prazos de lançamento.
-
-## Fora do primeiro lançamento
-Assinaturas, candidatura automática, execução remota de laboratórios e agentes autônomos com acesso privilegiado.
+Consulte as issues de cada repositório. São prioridades, não prazos.
