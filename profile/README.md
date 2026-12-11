@@ -23,9 +23,9 @@ A proposta é ligar o que as vagas pedem ao que estudar e praticar. O primeiro e
 | [jobs](https://github.com/TheOpsNation/jobs) | Vagas e Market Radar | Ativo |
 | [roadmaps](https://github.com/TheOpsNation/roadmaps) | Trilhas, referências e competências | Em rascunho |
 | [labs](https://github.com/TheOpsNation/labs) | Exercícios práticos, locais e gratuitos | Em rascunho |
-| [ai-hub](https://github.com/TheOpsNation/ai-hub) | Agentes, skills, prompts e MCP Servers | Planejado |
-| [interviews](https://github.com/TheOpsNation/interviews) | Preparação para entrevistas técnicas | Planejado |
-| [showcase](https://github.com/TheOpsNation/showcase) | Projetos e portfólios da comunidade | Planejado |
+| [ai-hub](https://github.com/TheOpsNation/ai-hub) | Agentes, skills, prompts e MCP Servers | Congelado |
+| [interviews](https://github.com/TheOpsNation/interviews) | Preparação para entrevistas técnicas | Congelado |
+| [showcase](https://github.com/TheOpsNation/showcase) | Projetos e portfólios da comunidade | Congelado |
 
 ## Contribua
 

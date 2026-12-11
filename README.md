@@ -18,7 +18,7 @@ Perfil da organização e padrões compartilhados pelos repositórios.
 
 ## Como usar
 
-Estes padrões valem nos repositórios que não têm os próprios.
+Contribuição, conduta, segurança, governança e o modelo de PR valem também nos repositórios que não têm os próprios.
 
 ## Contribua
 
