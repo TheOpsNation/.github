@@ -6,4 +6,4 @@
 4. Nunca publique tokens, credenciais, dados pessoais de terceiros ou conteúdo confidencial.
 5. Aguarde revisão. Não considere uma contribuição aprovada antes do merge.
 
-As licenças definitivas de código e conteúdo ainda serão aprovadas pelos mantenedores. Até lá, não presuma uma licença de reutilização.
+Ao contribuir, você concorda em licenciar sua contribuição conforme o `LICENSE` do repositório (veja [GOVERNANCE.md](GOVERNANCE.md)). Não envie material que você não pode licenciar.
